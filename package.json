@@ -1,0 +1,30 @@
+{
+  "name": "bus-lector",
+  "version": "1.0.0",
+  "description": "Bus Lector: app para aprender a leer por sílabas (primer grado, Costa Rica). Node.js + PostgreSQL.",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "migrate": "node scripts/migrate.js",
+    "seed": "node scripts/seed.js",
+    "setup": "node scripts/migrate.js && node scripts/seed.js",
+    "audio:pregen": "node scripts/pregen-audio.js",
+    "audio:list": "node scripts/pregen-audio.js --list",
+    "test": "node --test test/*.test.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "compression": "^1.8.2",
+    "cookie-parser": "^1.4.7",
+    "express": "^4.22.3",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "pg": "^8.23.1"
+  }
+}
