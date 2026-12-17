@@ -29,7 +29,8 @@ services:
 
 databases:
   - name: bus-lector-db
-    databaseName: buslector
-    user: buslector
+    databaseName: bus_lector_db
+    user: bus_lector_db_user
+    postgresMajorVersion: "16"
     plan: free             # la base gratuita de Render caduca; usa un plan de pago para uso real
     region: oregon
